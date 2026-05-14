@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Neo3D - Infinite Scroll Experience</title>
+<link rel="stylesheet" href="style.css" type="text/css"/>
+</head>
+<body>
+<canvas id="three-canvas"></canvas>
+<div class="noise"></div>
+<div class="cursor-light"></div>
+
+<nav id="navbar">
+  <div class="logo">Neo<span>3D</span></div>
+  <button class="menu-btn" id="menuBtn">☰</button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="home">
+  <div class="hero-content scroll-fade">
+    <span class="tag fade-item">3D Scroll Experience</span>
+    <h1 class="fade-item">Infinite Digital Motion</h1>
+    <p class="fade-item">A modern Three.js landing page with animated 3D objects, smooth scrolling, fixed navbar behavior, fade-in and fade-out scroll animation, and infinite-style content flow.</p>
+    <div class="btn-group fade-item">
+      <a class="btn" href="#about">Start Exploring</a>
+      <a class="btn secondary" href="#features">See Features</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="content">
+    <div class="scroll-fade">
+      <span class="tag fade-item">About Website</span>
+      <h2 class="fade-item">Built for smooth visual storytelling.</h2>
+      <p class="fade-item">This page reacts to scroll. The 3D scene moves, the camera shifts, navbar changes style, and every content block appears with a soft fade animation.</p>
+    </div>
+    <div class="glass-card fade-item">
+      <h3>Scroll Power</h3>
+      <p>Move down the page and watch text, cards, background objects, and opacity change together.</p>
+      <div class="stat-grid">
+        <div class="stat"><strong>3D</strong><span>Three.js Scene</span></div>
+        <div class="stat"><strong>∞</strong><span>Loop Feel</span></div>
+        <div class="stat"><strong>60fps</strong><span>Animation Goal</span></div>
+        <div class="stat"><strong>JS</strong><span>Scroll Logic</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="content">
+    <div class="glass-card fade-item">
+      <h3>Main Effects</h3>
+      <div class="feature-list">
+        <div class="feature"><h3>3D Background</h3><p>Floating particles and rotating geometry created with Three.js.</p></div>
+        <div class="feature"><h3>Scroll Fade Out</h3><p>Hero content slowly fades and moves as the user scrolls down.</p></div>
+        <div class="feature"><h3>Infinite Feel</h3><p>Moving marquee text and long sections create a continuous scroll experience.</p></div>
+      </div>
+    </div>
+    <div class="scroll-fade">
+      <span class="tag fade-item">Features</span>
+      <h2 class="fade-item">Animations that feel alive.</h2>
+      <p class="fade-item">Use this as a base template for a portfolio, crypto landing page, SaaS product, agency website, or futuristic personal brand page.</p>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="hero-content scroll-fade">
+    <span class="tag fade-item">Infinite Marquee</span>
+    <h2 class="fade-item">Scroll. Fade. Rotate. Repeat.</h2>
+    <p class="fade-item">The background animation keeps running while the foreground content reveals itself section by section.</p>
+    <div class="marquee-wrap fade-item">
+      <div class="marquee">
+        <span>THREE.JS</span><span>SCROLL</span><span>ANIMATION</span><span>FADE OUT</span><span>INFINITE</span>
+        <span>THREE.JS</span><span>SCROLL</span><span>ANIMATION</span><span>FADE OUT</span><span>INFINITE</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="footer">
+  <div class="hero-content scroll-fade">
+    <span class="tag fade-item">Ready</span>
+    <h2 class="fade-item">Create your next 3D website.</h2>
+    <p class="fade-item">Replace this text with your own content, change the colors, add more sections, and customize the 3D object to match your brand.</p>
+    <div class="btn-group fade-item">
+      <a class="btn" href="#home">Back To Top</a>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
